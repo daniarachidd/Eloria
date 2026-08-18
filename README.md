@@ -51,7 +51,7 @@ Create a `.env.local` file in the project root with the following:
 NEXT_PUBLIC_SUPABASE_URL=
 NEXT_PUBLIC_SUPABASE_ANON_KEY=
 STRIPE_SECRET_KEY=
-STRIPE_WEBHOOK_SECRET=
+NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY=
 ```
 
 <!-- Confirm this list matches your actual .env.local — add or remove variables as needed -->
